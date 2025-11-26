@@ -1,0 +1,156 @@
+
+<!-- saved from url=(0032)http://127.0.0.1:5500/index.html -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"></head><body>
+
+        
+            <title>my page!</title>
+         
+        
+        <style>
+                body{
+                    background:rgb(41, 38, 38);
+                    color:white;
+                    font-family:Arial, Helvetica, sans-serif;
+                    margin: 0;
+                    padding: 0;
+                   
+                }
+                header {
+                    background-color: black;
+                    background-image: url("img/coffee.webp");
+                    background-size: 100px;
+                    height: 400px;
+                    padding: 20px;
+                    text-align: center;
+                    
+                }
+
+                header { 
+                    color:white;
+                    text-decoration: none;
+                    text-transform: uppercase;
+                    margin-top: 40px;
+
+                }
+                header .logo a{
+                    background-size: 20px;
+                    display:inline-block;
+                    height: 80px;
+                    position: relative;
+                    top: 30px;
+                    width: 300px
+            
+                section {
+                    backgrond-color:white;
+                    color:gray;
+                    padding: 20px;
+                    display:flex;
+                    flex-direction:row;
+                }
+
+                div{
+                    background:red;
+                    margin: auto;
+                    width:100px;
+
+                features figure{
+                    margin: auto;
+                    width: 200px;
+
+                }
+                features figure img {
+                    border-radius: 50px;
+                    width:200px
+                }
+                }
+
+                ul{
+                    margin: 0;
+                    padding: 0;
+                    list-style-type:none;
+                }
+
+                li{
+                    display:inline-block;
+                    margin-right:20px
+                }
+                footer{
+                    background:black;
+                    padding: 10px 20px;
+                }>
+
+    <body>
+        <header>
+            <nav>
+                <ul>
+                    <li><a href="/">home</a></li>
+                    <li><a href="menu.html">menu</a></li>
+                    <li class="logo">
+                        <a href="/">
+                            <img src="/img/bakery 2logo.webp" ait="logo">
+                        </a>
+                    </li>
+                    <li><a href="locations.html" >locations</a></li>
+                    <li><a href="contact.html">contact</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section class="features">
+            <figure>
+                <img src="img/bread.webp" alt="amazing fresh baked bread">
+              <figcaption>Fresh Baked Bread</figcaption>
+            </figure>
+              <figure>
+                <img src="img/coffee cup 2.webp" alt=
+              <figcaption>Home Roasted coffee</figcaption>
+            </figure>  <figure>
+                <img src="img/goods.webp" alt="home goods">
+              <figcaption>Goods Market</figcaption>
+            </figure>
+
+        </section>
+        
+
+        <footer>footer</footer>
+        
+    <!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+</body>
+
+</html></style></body></html>
